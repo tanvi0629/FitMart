@@ -1,4 +1,5 @@
 // src/components/CartDrawer.jsx
+import PropTypes from "prop-types";
 import { useEffect } from "react";
 import { fmt } from "../utils/formatters";
 import { Link } from "react-router-dom";
@@ -226,5 +227,10 @@ function CartDrawer({
     </>
   );
 }
+CartDrawer.propTypes = {
+  isOpen: PropTypes.bool,
+  onClose: PropTypes.func,
+  cartItems: PropTypes.array,
+};
 
 export default CartDrawer;

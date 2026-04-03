@@ -1,4 +1,5 @@
 // src/components/Navbar.jsx
+import PropTypes from "prop-types";
 import { useNavigate } from "react-router-dom";
 import { signOut } from "firebase/auth";
 import { auth } from "../auth/firebase";
@@ -231,3 +232,8 @@ export default function Navbar({
     </nav>
   );
 }
+Navbar.propTypes = {
+  isLanding: PropTypes.bool,
+  navOpaque: PropTypes.bool,
+  user: PropTypes.object,
+};
